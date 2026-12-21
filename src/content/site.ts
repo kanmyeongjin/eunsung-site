@@ -306,7 +306,7 @@ const KO: Content = {
 
 const EN: Content = {
   legalName: 'eunsung&G Co.Ltd',
-  ceo: 'Kan Youngsuk',
+  ceo: 'Kan Youngseok',
   address: 'Rm 401, 129 Sangdo-ro, Dongjak-gu, Seoul 06950, Republic of Korea',
   hours: 'Weekdays 09:00–18:00 KST (closed on weekends and public holidays)',
   phone: COMPANY.phoneIntl,
@@ -344,7 +344,7 @@ const EN: Content = {
   },
   overview: [
     { label: 'Company name', value: 'eunsung&G Co.Ltd (주식회사 은성이앤지)' },
-    { label: 'CEO', value: 'Kan Youngsuk' },
+    { label: 'CEO', value: 'Kan Youngseok' },
     { label: 'Established', value: 'August 2012' },
     { label: 'Business registration no.', value: COMPANY.businessNumber },
     { label: 'Business type', value: 'Construction: specialized fire protection installation, mechanical installation' },
@@ -365,16 +365,16 @@ const EN: Content = {
     title: 'About us',
     description: 'A message from our CEO and information about the company.',
     greetingHeading: 'Message from the CEO',
-    greeting: `Thank you for visiting. I am Kan Youngsuk, CEO of eunsung&G Co.Ltd.
+    greeting: `Thank you for visiting. I am Kan Youngseok, CEO of eunsung&G Co.Ltd.
 
 We install fire protection and mechanical systems, working in the parts of a building people rarely see to keep them safe and comfortable.
 
 We will earn your trust through honest workmanship and careful quality control.
 
 Thank you for your continued interest and support.`,
-    signature: 'Kan Youngsuk, CEO, eunsung&G Co.Ltd',
-    photoAlt: 'Kan Youngsuk, CEO of eunsung&G Co.Ltd',
-    photoCaption: 'Kan Youngsuk, CEO',
+    signature: 'Kan Youngseok, CEO, eunsung&G Co.Ltd',
+    photoAlt: 'Kan Youngseok, CEO of eunsung&G Co.Ltd',
+    photoCaption: 'Kan Youngseok, CEO',
     overviewHeading: 'Company overview',
     locationHeading: 'Location',
   },
@@ -406,7 +406,7 @@ Thank you for your continued interest and support.`,
     ],
     officerHeading: '6. Privacy officer',
     officer: [
-      { label: 'Officer', value: 'Kan Youngsuk, CEO' },
+      { label: 'Officer', value: 'Kan Youngseok, CEO' },
       { label: 'Phone', value: COMPANY.phoneIntl },
       { label: 'Email', value: COMPANY.email },
     ],
