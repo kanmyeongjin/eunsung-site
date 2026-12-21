@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1f2a33;
+  --color-steel: #5b6770;
+  --color-rule: #d5dade;
+  --color-mist: #f2f4f5;
+  --color-fire: #c4161c;
+  --font-sans: var(--font-plex), "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  word-break: keep-all;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-fire);
+  outline-offset: 3px;
+}
+
+/* 첫 화면 배관도: 선이 한 번 그려지는 것만 움직임으로 둔다 */
+.pipe-draw {
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  animation: pipe-draw 1.6s ease-out forwards;
+}
+.pipe-head {
+  opacity: 0;
+  animation: pipe-head 0.4s ease-out 1.2s forwards;
+}
+@keyframes pipe-draw {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes pipe-head {
+  to { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pipe-draw { animation: none; stroke-dashoffset: 0; }
+  .pipe-head { animation: none; opacity: 1; }
+}
