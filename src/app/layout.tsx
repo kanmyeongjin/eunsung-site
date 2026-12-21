@@ -12,8 +12,6 @@ const plex = IBM_Plex_Sans_KR({
 })
 
 export const metadata: Metadata = {
-  title: '주식회사 은성이앤지 (eunsung&G Co.Ltd)',
-  description: '소방시설·기계설비 공사 전문 기업 주식회사 은성이앤지입니다.',
   metadataBase: new URL('https://www.eunsungeng.co.kr'),
 }
 
