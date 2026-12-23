@@ -9,6 +9,8 @@ const plex = IBM_Plex_Sans_KR({
   weight: ['400', '500', '600', '700'],
   variable: '--font-plex',
   display: 'swap',
+  // 한글 폰트는 조각이 280개라 미리 받으면 로고·본문이 밀린다. 쓰는 글자 조각만 받게 한다.
+  preload: false,
 })
 
 export const metadata: Metadata = {
