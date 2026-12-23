@@ -5,10 +5,6 @@ export const COMPANY = {
   englishName: 'eunsung&G Co.Ltd',
   businessNumber: '108-86-02738',
   email: 'admin@eunsungeng.co.kr',
-  phone: '02-812-6988',
-  fax: '02-813-5481',
-  phoneIntl: '+82-2-812-6988',
-  faxIntl: '+82-2-813-5481',
   mapUrl:
     'https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EB%8F%99%EC%9E%91%EA%B5%AC%20%EC%83%81%EB%8F%84%EB%A1%9C%20129',
   copyright: `© ${new Date().getFullYear()} eunsung&G Co.Ltd. All rights reserved.`,
@@ -29,11 +25,9 @@ export type Content = {
   ceo: string
   address: string
   hours: string
-  phone: string
-  fax: string
   nav: { label: string; path: string }[]
   langSwitchLabel: string
-  footer: { ceo: string; businessNumber: string; address: string; phoneFax: string; hours: string; email: string; privacy: string }
+  footer: { ceo: string; businessNumber: string; address: string; hours: string; email: string; privacy: string }
   home: {
     metaTitle: string
     metaDescription: string
@@ -66,7 +60,7 @@ export type Content = {
     locationHeading: string
   }
   contact: {
-    labels: { main: string; fax: string; email: string; address: string; map: string }
+    labels: { email: string; address: string; map: string }
     metaTitle: string
     metaDescription: string
     title: string
@@ -199,8 +193,6 @@ const KO: Content = {
   ceo: '간영석',
   address: '서울특별시 동작구 상도로 129 (상도동, 남광빌딩 401호)',
   hours: '평일 09:00~18:00 (주말·공휴일 휴무)',
-  phone: COMPANY.phone,
-  fax: COMPANY.fax,
   nav: [
     { label: '홈', path: '/' },
     { label: '회사소개', path: '/about/' },
@@ -212,7 +204,6 @@ const KO: Content = {
     ceo: '대표이사',
     businessNumber: '사업자등록번호',
     address: '주소',
-    phoneFax: '전화 · 팩스',
     hours: '업무시간',
     email: '이메일',
     privacy: '개인정보처리방침',
@@ -269,11 +260,11 @@ const KO: Content = {
     locationHeading: '오시는 길',
   },
   contact: {
-    labels: { main: '대표전화', fax: '팩스', email: '이메일', address: '주소', map: '네이버 지도에서 위치 보기' },
+    labels: { email: '이메일', address: '주소', map: '네이버 지도에서 위치 보기' },
     metaTitle: '문의 | 주식회사 은성이앤지',
-    metaDescription: '소방·기계·위생 설비 공사 견적과 시공 문의는 전화나 이메일로 받습니다.',
+    metaDescription: '소방·기계·위생 설비 공사 견적과 시공 문의는 이메일로 받습니다.',
     title: '문의',
-    description: '견적과 시공 문의는 전화나 이메일로 받습니다.',
+    description: '견적과 시공 문의는 이메일로 받습니다.',
     tipsHeading: '문의하실 때 알려 주세요',
     tips: [
       '공사 현장 주소와 건물 용도 (사무실, 상가, 주택, 공장 등)',
@@ -289,7 +280,7 @@ const KO: Content = {
     description: '주식회사 은성이앤지는 개인정보 보호법에 따라 이용자의 개인정보를 보호합니다.',
     sections: [
       { title: '1. 웹사이트에서 수집하는 개인정보', body: '이 웹사이트는 회원가입, 문의 양식, 쿠키를 이용한 방문 추적 기능이 없으며, 방문자의 개인정보를 수집하지 않습니다.' },
-      { title: '2. 전화·이메일 문의로 받는 정보', body: '전화나 이메일로 문의하실 때 알려 주시는 이름, 연락처, 이메일 주소, 공사 현장 정보는 문의 답변과 견적·시공 상담에만 이용합니다.' },
+      { title: '2. 이메일 문의로 받는 정보', body: '이메일로 문의하실 때 알려 주시는 이름, 연락처, 이메일 주소, 공사 현장 정보는 문의 답변과 견적·시공 상담에만 이용합니다.' },
       { title: '3. 보유 및 이용 기간', body: '문의 정보는 상담이 끝나면 지체 없이 파기합니다. 다만 계약이 체결된 경우에는 관련 법령(전자상거래 등에서의 소비자보호에 관한 법률, 국세기본법 등)에서 정한 기간 동안 보관합니다.' },
       { title: '4. 제3자 제공', body: '법령에 따른 요청이 있는 경우를 제외하고 개인정보를 제3자에게 제공하지 않습니다.' },
       { title: '5. 정보주체의 권리', body: '문의하신 분은 언제든지 본인 정보의 열람, 정정, 삭제를 요청하실 수 있습니다. 아래 연락처로 요청해 주시면 지체 없이 처리합니다.' },
@@ -297,7 +288,6 @@ const KO: Content = {
     officerHeading: '6. 개인정보 보호책임자',
     officer: [
       { label: '책임자', value: '대표이사 간영석' },
-      { label: '전화', value: COMPANY.phone },
       { label: '이메일', value: COMPANY.email },
     ],
     effective: '시행일: 2026년 12월 21일',
@@ -309,8 +299,6 @@ const EN: Content = {
   ceo: 'Kan Youngseok',
   address: 'Rm 401, 129 Sangdo-ro, Dongjak-gu, Seoul 06950, Republic of Korea',
   hours: 'Weekdays 09:00–18:00 KST (closed on weekends and public holidays)',
-  phone: COMPANY.phoneIntl,
-  fax: COMPANY.faxIntl,
   nav: [
     { label: 'Home', path: '/' },
     { label: 'About', path: '/about/' },
@@ -322,7 +310,6 @@ const EN: Content = {
     ceo: 'CEO',
     businessNumber: 'Business registration no.',
     address: 'Address',
-    phoneFax: 'Phone · Fax',
     hours: 'Business hours',
     email: 'Email',
     privacy: 'Privacy policy',
@@ -379,11 +366,11 @@ Thank you for your continued interest and support.`,
     locationHeading: 'Location',
   },
   contact: {
-    labels: { main: 'Main phone', fax: 'Fax', email: 'Email', address: 'Address', map: 'View on Naver Map' },
+    labels: { email: 'Email', address: 'Address', map: 'View on Naver Map' },
     metaTitle: 'Contact | eunsung&G Co.Ltd',
-    metaDescription: 'Contact eunsung&G Co.Ltd by phone or email for quotes and installation enquiries.',
+    metaDescription: 'Contact eunsung&G Co.Ltd by email for quotes and installation enquiries.',
     title: 'Contact',
-    description: 'We take quote and installation enquiries by phone or email.',
+    description: 'We take quote and installation enquiries by email.',
     tipsHeading: 'Please include in your enquiry',
     tips: [
       'Site address and building use (office, retail, residential, factory, etc.)',
@@ -399,7 +386,7 @@ Thank you for your continued interest and support.`,
     description: 'eunsung&G Co.Ltd protects personal information in accordance with the Personal Information Protection Act of Korea.',
     sections: [
       { title: '1. Information collected by this website', body: 'This website has no sign-up, enquiry form or cookie-based visitor tracking, and does not collect personal information from visitors.' },
-      { title: '2. Information received by phone or email', body: 'Names, contact details, email addresses and site information you give us when contacting us by phone or email are used only to answer your enquiry and to provide quotes and installation consultations.' },
+      { title: '2. Information received by email', body: 'Names, contact details, email addresses and site information you give us when contacting us by email are used only to answer your enquiry and to provide quotes and installation consultations.' },
       { title: '3. Retention', body: 'Enquiry information is deleted without delay once the consultation ends. If a contract is signed, it is kept for the periods required by Korean law, such as the Act on Consumer Protection in Electronic Commerce and the Framework Act on National Taxes.' },
       { title: '4. Disclosure to third parties', body: 'We do not provide personal information to third parties except when required by law.' },
       { title: '5. Your rights', body: 'You may ask to view, correct or delete your information at any time. Contact us at the details below and we will act on your request without delay.' },
@@ -407,7 +394,6 @@ Thank you for your continued interest and support.`,
     officerHeading: '6. Privacy officer',
     officer: [
       { label: 'Officer', value: 'Kan Youngseok, CEO' },
-      { label: 'Phone', value: COMPANY.phoneIntl },
       { label: 'Email', value: COMPANY.email },
     ],
     effective: 'Effective date: 21 December 2026',

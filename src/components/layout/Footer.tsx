@@ -28,10 +28,6 @@ export default function Footer() {
             {t.address}
             <span className="block text-xs text-white/45">{other.address}</span>
           </dd>
-          <dt className="text-white/45">{f.phoneFax}</dt>
-          <dd>
-            {t.phone} · {t.fax}
-          </dd>
           <dt className="text-white/45">{f.hours}</dt>
           <dd>{t.hours}</dd>
           <dt className="text-white/45">{f.email}</dt>
